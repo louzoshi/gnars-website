@@ -34,8 +34,8 @@ const FARCASTER_TV_CACHE_KEY = "farcaster-tv-aggregator:v1";
 
 const LRU_MAX_ENTRIES = 6;
 
-// RPC client - prefer server-side ALCHEMY_API_KEY, fallback to NEXT_PUBLIC_ for compatibility
-const alchemyKey = process.env.ALCHEMY_API_KEY || process.env.NEXT_PUBLIC_ALCHEMY_API_KEY;
+// RPC client - server-side ALCHEMY_API_KEY; public Base RPC when unset
+const alchemyKey = process.env.ALCHEMY_API_KEY;
 const rpcUrl = alchemyKey
   ? `https://base-mainnet.g.alchemy.com/v2/${alchemyKey}`
   : "https://mainnet.base.org";

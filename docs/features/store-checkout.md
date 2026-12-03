@@ -28,7 +28,7 @@ Everything right of "verifies payment" already exists (`src/services/keepkey-dro
 - **PCI**: never touch raw card data (see the payments/liability note in
   `docs/integrations/keepkey-fulfillment.md`).
 - **Stack already in place**: thirdweb (login + sponsored writes on Base) + wagmi/viem
-  reads, treasury address in `src/lib/config.ts`, `USDC_BASE`, and Postgres (`pg`, used by
+  reads, treasury and USDC addresses in `src/lib/config.ts`, and Postgres (`pg`, used by
   `/rounds`) available for order persistence.
 
 ## Options
